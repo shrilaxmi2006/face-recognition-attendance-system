@@ -17,7 +17,9 @@ MODELS_DIR.mkdir(parents=True, exist_ok=True)
 
 class Config:
     # Security
-    SECRET_KEY = os.getenv("SECRET_KEY", "hackathon-super-secret-jwt-key-2026-attendance")
+    SECRET_KEY = os.getenv("SECRET_KEY")
+    if not SECRET_KEY:
+        raise RuntimeError("SECRET_KEY environment variable is required")
     JWT_EXPIRATION_HOURS = int(os.getenv("JWT_EXPIRATION_HOURS", "24"))
 
     # Database
