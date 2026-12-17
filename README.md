@@ -21,7 +21,7 @@
 6. [Database Schema](#-database-schema)
 7. [Installation & Setup](#-installation--setup)
 8. [Running the Application](#-running-the-application)
-9.[REST API Documentation](#-rest-api-documentation)
+9. [REST API Documentation](#-rest-api-documentation)
 10. [Privacy & Security Framework](#-privacy--security-framework)
 11. [Automated Test Suite](#-automated-test-suite)
 12. [Future Enhancements](#-future-enhancements)
