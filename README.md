@@ -258,33 +258,7 @@ npm run dev
 
 ---
 
-## 🏆 Hackathon Demo Flow & Presentation Guide
 
-Follow this sequence for an engaging hackathon presentation:
-
-```text
- 1. Sign In (Admin)
-    └── Use Quick-Fill button -> admin / admin123
- 2. Dashboard Analytics
-    └── Highlight live presence rate, 7-day trend area chart, and <75% attendance alerts
- 3. Attendance Session
-    └── Go to "Sessions" -> Show active "Database Management Systems (CS-302)"
- 4. Live Recognition (The Star Feature!)
-    └── Go to "Live Recognition" -> Watch webcam detect face & target reticle
-    └── Show confidence score & "Attendance Marked ✓" badge
- 5. Anti-Duplicate Demo
-    └── Keep camera on the same student or click "Rahul Sharma (Test Match)" again
-    └── Notice the amber banner: "Attendance Already Recorded" (Zero duplicate DB writes!)
- 6. Rejection of Unknown Persons
-    └── Click "Unknown Face" simulation -> Notice the red alert: "Unknown Face Detected"
- 7. Student Registration
-    └── Go to "Face Registration" -> Show 3-step progressive capture & privacy consent notice
- 8. Student Portal Experience
-    └── Sign out -> Sign in with "STU101 / student123"
-    └── Display student attendance percentage, 30-day visual calendar, and history
- 9. Export Audit Reports
-    └── Sign back into Admin -> "Reports" -> Click "Export Excel (.xlsx)"
-```
 
 ---
 
